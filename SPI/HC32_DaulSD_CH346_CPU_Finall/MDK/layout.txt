@@ -1,0 +1,14 @@
+                                                         Func0 Func1 Func2 Func3 Func4 Func5 Func6 Func7 Func8 Func9 Func10 Func11 Func12 Func13 Func14 Func15 Func16~31 Func32~63
+         36   M6   27 24   19 PB1  ADC12_IN9/CMP3_INP2 - GPO -    TIM4_1_OWL TIM6_3_PWMB TIMA_1_PWM7 TIMA_3_PWM4 - QSPI_QSSN KEYOUT5 SDIO2_D3 I2S2_EXCK - - - EVNTP201 EVENTOUT - Func_Grp1
+         37   L6   28 25   20 PB2  PVD2EXINP      -      GPO VCOUT123 - TIM6_TRIGB TIMA_1_PWM8 - EMB_IN1 QSPI_QSIO3 - SDIO2_D2 I2S2_MCK - - - EVNTP202 EVENTOUT - Func_Grp1
+         47   L10  29 27   21 PB10 -        EIRQ10 -     GPO ADTRG2 TIM4_2_OVH - TIMA_2_PWM3 TIMA_5_PWM8 - QSPI_QSIO2 - SDIO1_D7 I2S3_EXCK - - - EVNTP210 EVENTOUT - Func_Grp2
+         51   L12  33 31   25 PB12 -        EIRQ12 -     GPO VCOUT1 TIM4_2_OVL TIM6_TRIGB TIMA_1_PWM8 - EMB_IN2 QSPI_QSIO1 - SDIO2_D1 I2S3_MCK - - - EVNTP212 EVENTOUT - Func_Grp2
+         52   K12  34 32   26 PB13 -        EIRQ13 -     GPO VCOUT2 TIM4_1_OUL TIM6_1_PWMB TIMA_1_PWM5 - - QSPI_QSIO0 - SDIO2_D0 - - - - EVNTP213 EVENTOUT - Func_Grp2
+         53   K11  35 33   27 PB14 -        EIRQ14 -     GPO VCOUT3 TIM4_1_OVL TIM6_2_PWMB TIMA_1_PWM6 - - QSPI_QSCK - SDIO1_D6 - - - - EVNTP214 EVENTOUT - Func_Grp2
+         54   K10  36 34   28 PB15 -        EIRQ15 -     GPO RTC_OUT TIM4_1_OWL TIM6_3_PWMB TIMA_1_PWM7 TIMA_6_TRIG EMB_IN4 USART3_CK - SDIO1_CK - - - - EVNTP215 EVENTOUT - Func_Grp2
+                                                         Func0 Func1 Func2 Func3 Func4 Func5 Func6 Func7 Func8 Func9 Func10 Func11 Func12 Func13 Func14 Func15 Func16~31 Func32~63
+         94   A4   60 56   44 PB11/MD -     NMI   -      -   -    -     -      -      -      -    -    -    -    -       -   -   -   EVNTP211 - -   -               
+                PB0~PB10,                                                         
+                PB12~PB15                                                         
+                PB11         支持        -         -         支持      输入专用           
+        PB11/MD      模式输入，固定为输入状态。复位引脚（NRST）解除（从低电平变为高电平）时，本管脚必须固                 
